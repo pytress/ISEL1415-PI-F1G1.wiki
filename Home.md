@@ -1,1 +1,2 @@
-Welcome to the ISEL1415-PI-F1G1 wiki!
+Link to try API
+[https://developer.worldweatheronline.com/page/explorer-free](https://developer.worldweatheronline.com/page/explorer-free)
